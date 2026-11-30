@@ -2,6 +2,12 @@
 
 This coursework project uses Python to explore how bike rentals vary by hour, season, and weather. It includes an exploratory notebook and a Streamlit dashboard built from historical Capital Bikeshare data.
 
+[Open the live dashboard](https://bike-sharing-dataset-galang-rakha.streamlit.app/)
+
+## Dashboard preview
+
+![Capital Bikeshare dashboard showing year and season filters, rental metrics, and hourly patterns for working days and weekends or holidays](docs/images/dashboard.webp)
+
 ## What to Explore
 
 - Compare average hourly rentals on working and non-working days.
