@@ -6,7 +6,7 @@ This coursework project uses Python to explore how bike rentals vary by hour, se
 
 - Compare average hourly rentals on working and non-working days.
 - Inspect seasonal and monthly patterns and compare rental counts across weather categories.
-- Use the year filter across the dashboard, the hour range for hourly patterns, and the season selection for daily summaries. Keep at least one season selected.
+- Use the year and season filters across all views. The hour range affects only the hourly chart. An empty season selection shows a prompt to select a season.
 
 ## Run Locally
 
@@ -19,11 +19,11 @@ python -m venv .venv
 Activate the environment with `source .venv/bin/activate` on macOS or Linux, or `\.venv\Scripts\Activate.ps1` in Windows PowerShell. Then run:
 
 ```bash
-python -m pip install -r requirements.txt "scipy<1.16"
+python -m pip install -r requirements.txt
 python -m streamlit run dashboard.py
 ```
 
-The SciPy constraint keeps the pinned statsmodels release compatible with the Plotly trendline. Open the local URL shown by Streamlit. The CSVs are included in `Dataset/` and the dashboard reads them from that path.
+Open the local URL shown by Streamlit. The dashboard reads the included CSVs from `Dataset/`. It calculates the temperature chart's linear fit with NumPy when at least two distinct temperatures are available.
 
 ## Repository Contents
 

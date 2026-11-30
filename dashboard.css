@@ -1,0 +1,129 @@
+.stMainBlockContainer {
+    max-width: 1280px;
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+}
+
+.bike-hero {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: clamp(1.4rem, 4vw, 3rem);
+    overflow: hidden;
+    color: #ffffff;
+    background:
+        repeating-linear-gradient(120deg, transparent 0 33px, #ffffff0b 34px 35px, transparent 36px 67px),
+        linear-gradient(117deg, #101f40 0%, #132b61 56%, #1a489c 100%);
+    border-radius: 22px;
+}
+
+.bike-hero .bike-kicker,
+.bike-period span {
+    margin: 0;
+    color: #c0d3fd;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.bike-hero h1 {
+    margin: 0.4rem 0 0.6rem;
+    padding: 0;
+    color: #ffffff;
+    font-size: clamp(2.2rem, 5vw, 4.1rem);
+    font-weight: 750;
+    letter-spacing: -0.06em;
+    line-height: 1.02;
+}
+
+.bike-hero .bike-description {
+    margin: 0;
+    color: #e1ebff;
+    font-size: clamp(0.94rem, 2vw, 1.08rem);
+}
+
+.bike-period {
+    flex-shrink: 0;
+    min-width: 10rem;
+    padding-left: 1.1rem;
+    border-left: 2px solid #a6c2ff;
+}
+
+.bike-period strong {
+    display: block;
+    color: #ffffff;
+    font-size: 1.85rem;
+    font-weight: 650;
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+}
+
+.st-key-bike_filters {
+    padding: 0.9rem 1rem;
+    border: 1px solid #dbe4f1;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+[data-testid="stMetric"] {
+    height: 100%;
+    background: #ffffff;
+    border-radius: 14px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(1.35rem, 2.6vw, 2.05rem);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+}
+
+[class*="st-key-bike_panel_"] {
+    background: #ffffff;
+    border-radius: 14px;
+}
+
+[class*="st-key-bike_panel_"] [data-testid="stCaptionContainer"] {
+    color: #4e5f75;
+}
+
+[data-testid="stTabs"] button p {
+    font-weight: 650;
+}
+
+@media (max-width: 640px) {
+    .stMainBlockContainer {
+        padding-top: 3.5rem;
+        padding-inline: 0.9rem;
+    }
+
+    .bike-hero {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1.1rem;
+        border-radius: 16px;
+    }
+
+    .bike-period strong {
+        font-size: 1.42rem;
+    }
+
+    .st-key-bike_filters [data-testid="stHorizontalBlock"] {
+        gap: 0.65rem;
+    }
+
+    .st-key-bike_metrics [data-testid="stHorizontalBlock"] {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem;
+    }
+
+    .st-key-bike_metrics [data-testid="stColumn"] {
+        width: auto;
+        min-width: 0;
+    }
+
+    .st-key-bike_metrics [data-testid="stMetric"] {
+        padding: 0.75rem;
+    }
+}
